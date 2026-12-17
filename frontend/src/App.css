@@ -1,0 +1,394 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+.hero {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(5, 12, 25, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content {
+  text-align: center;
+  color: white;
+  width: 80%;
+  max-width: 900px;
+}
+
+.content h1 {
+  font-size: 64px;
+  margin-bottom: 20px;
+}
+
+.content h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.content p {
+  font-size: 20px;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.searchBox {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.searchBox input {
+  width: 70%;
+  padding: 18px;
+  border-radius: 50px;
+  border: none;
+  outline: none;
+  font-size: 18px;
+}
+
+.searchBox button {
+  padding: 18px 35px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.searchBox button:hover {
+  background: #1d4ed8;
+}
+
+/* Navbar */
+
+.navbar{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    padding:25px 70px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    z-index:100;
+}
+
+.logo{
+    color:white;
+    font-size:32px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#3b82f6;
+}
+
+.navLinks{
+    display:flex;
+    align-items:center;
+    gap:35px;
+}
+
+.navLinks a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:.3s;
+}
+
+.navLinks a:hover{
+    color:#60a5fa;
+}
+
+.loginBtn{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+/* ---------- Features Section ---------- */
+
+.features{
+    background:#08111f;
+    padding:80px 10%;
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:320px;
+    padding:35px;
+    border-radius:20px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    color:white;
+
+    transition:.3s;
+
+    border:1px solid rgba(255,255,255,.12);
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 35px rgba(59,130,246,.35);
+}
+
+.icon{
+
+    font-size:50px;
+
+    margin-bottom:20px;
+}
+
+.card h3{
+
+    margin-bottom:15px;
+
+    font-size:24px;
+}
+
+.card p{
+
+    color:#d1d5db;
+
+    line-height:1.7;
+}
+
+
+/* ---------- How It Works ---------- */
+
+.howWorks{
+    background:#0f172a;
+    color:white;
+    padding:80px 10%;
+    text-align:center;
+}
+
+.howWorks h2{
+    font-size:42px;
+    margin-bottom:60px;
+}
+
+.steps{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.stepCard{
+    width:320px;
+    padding:35px;
+    background:#1e293b;
+    border-radius:18px;
+    transition:.3s;
+}
+
+.stepCard:hover{
+    transform:translateY(-8px);
+}
+
+.stepNumber{
+    width:60px;
+    height:60px;
+    margin:auto;
+    border-radius:50%;
+    background:#2563eb;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.stepCard h3{
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+.stepCard p{
+    color:#cbd5e1;
+    line-height:1.6;
+}
+
+/* ================= VERIFY PAGE ================= */
+
+.verifyPage{
+
+    min-height:100vh;
+
+    background:#08111f;
+
+    color:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+}
+
+.verifyPage h1{
+
+    font-size:52px;
+
+    margin-bottom:20px;
+}
+
+.verifyPage p{
+
+    font-size:20px;
+
+    color:#cbd5e1;
+
+    width:700px;
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+    line-height:1.7;
+}
+
+.verifyPage textarea{
+
+    width:800px;
+
+    height:220px;
+
+    border:none;
+
+    outline:none;
+
+    resize:none;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    font-size:18px;
+
+    background:#1e293b;
+
+    color:white;
+
+    margin-bottom:30px;
+}
+
+.verifyBigBtn{
+
+    padding:18px 50px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.verifyBigBtn:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* ===================== VERIFY PAGE ===================== */
+
+.verifyPage {
+    min-height: 100vh;
+    background: #08111f;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.verifyPage h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.verifyPage p {
+    width: 700px;
+    text-align: center;
+    color: #cbd5e1;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+.verifyPage textarea {
+    width: 800px;
+    height: 220px;
+    background: #1e293b;
+    color: white;
+    border: none;
+    outline: none;
+    resize: none;
+    border-radius: 20px;
+    padding: 25px;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.verifyBigBtn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 40px;
+    padding: 18px 55px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.verifyBigBtn:hover {
+    background: #1d4ed8;
+}

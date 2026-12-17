@@ -1,1 +1,39 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+backend/venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
 
+# Environment Variables & Secrets (NEVER commit real API keys)
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+
+# Node.js & Frontend Builds
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+dist-ssr/
+*.local
+
+# Logs & OS/IDE Files
+*.log
+logs/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
